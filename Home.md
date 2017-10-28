@@ -8,6 +8,6 @@ Welcome to the Nylo's documentation!
 
 **Wait, how?** You might want to read "How will Nylo change the world".
 
-**How is Nylo better than Sex?** You might want to read the overview.
+**How is Nylo better than Sex?** You might want to read "[Quick Deep Documentation](https://github.com/veggero/nylo/wiki/Quick-Deep-Documentation)".
 
 **Where can I use Nylo?** I'm... still working on it. 
