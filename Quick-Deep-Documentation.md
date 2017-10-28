@@ -1,7 +1,8 @@
 **Why is Nylo such awesome?**
 
 Good question, thanks for asking. Here's something you might like:
-TL;DR? Read the ASAP Overview instead.
+
+TL;DR? Read the [ASAP Documentation](https://github.com/veggero/nylo/wiki/Overview) instead.
 
 **1) Colon as assignation symbol**
 
