@@ -179,4 +179,4 @@ fn expected just an integer, but a list of integer was given. Therefore, the fun
     top: max(list)
     list: {int x | x^2 / top^2} (list)
     
-            
+Now run, read some ACTUAL [Examples](https://github.com/veggero/nylo/wiki/Actual-Examples)! 
