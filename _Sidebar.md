@@ -1,0 +1,1 @@
+![](https://github.com/veggero/nylo/blob/master/images/NyloLogo.png?raw=true)
