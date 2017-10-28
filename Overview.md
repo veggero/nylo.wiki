@@ -50,4 +50,4 @@ or like this if you have to
 
 ### 10) So many other amazing things
 
-Check the more advanced documentation to learn about all of the amazing things Nylo can do.
+Check [the more advanced documentation](https://github.com/veggero/nylo/wiki/Quick-Deep-Documentation) to learn about all of the amazing things Nylo can do.
