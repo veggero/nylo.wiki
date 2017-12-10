@@ -48,6 +48,17 @@ or like this if you have to
     3 {print('write this 3 times')}
     [1,2,3] {x|print(x)}
 
-### 10) So many other amazing things
+### 10) Use indentation, it's cool
+
+    sum_two_numbers:
+        int a, b | a+b
+
+    2
+        print('repeat this 2 times')
+
+    hunger > 10
+        eat()
+
+### 11) So many other amazing things
 
 Check [the more advanced documentation](https://github.com/veggero/nylo/wiki/Quick-Deep-Documentation) to learn about all of the amazing things Nylo can do.
