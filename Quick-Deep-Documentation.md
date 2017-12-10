@@ -9,7 +9,7 @@ TL;DR? Read the [ASAP Documentation](https://github.com/veggero/nylo/wiki/Overvi
     answer: 42
 
 This isn't exactly a exciting feature, but we really have to tell you about this to make you understand most Nylo examples. In order to assign a variable you shall use : instead of =. This is for three reasons: 
-First, in this way we can use = instead of == to actually confront two variables, wich makes it more clear .
+First, in this way we can use = instead of == to actually confront two variables, which makes it more clear .
 Second, using a = as assignation symbol doesn't make any sense, as expressions like a=a+1 are impossible for any school-grade kid. Assignation and equalization are simply two different things.
 Third, we wanted to make a more dictionary-like assignation. In dictionaries you use colon to separate couples of key and value, and in code you use colon to assign a value.
 
@@ -20,8 +20,14 @@ Third, we wanted to make a more dictionary-like assignation. In dictionaries you
 In Nylo you will quite often use functions, as we encourage them more than in other languages. We therefore created a more concise and easy function definition: {[arguments |] code}.
 
     // Arguments are facultative
-    mew: {print('meeow')}
+    mew: {print 'meeow'}
     mew()
+
+You can also indent instead of using brackets:
+
+    pitagora:
+        int a, b |
+        sqrt(a^2 + b^2)
     
 **3) Kinda Dynamic Types**
 
@@ -46,23 +52,23 @@ Although, you can pretty much save whatever you want in any variable. But if you
 Of course, you can set types in function definitions too:
 
     {int x, y | x + y}
-    {string[len()>5] k | print(k)}
+    {string[len()>5] k | print k}
     
     // Multiple arguments
-    ignore_a_bunch: {int x, y, string k, z, list int n}
+    ignore_a_bunch: {int x, y, string k, z, list int n |}
     
 You should always check your function's types and value:
 
-    gimme_binary: {list char[='0' or ='1'] binary | return(binary)}
+    gimme_binary: {list char[='0' or ='1'] binary | return binary}
     
 **4) Calling objects with functions**
 
-In Nylo every object or istance can manage being called both with (values) and {functions}, even at the same time. Here's a couple of common examples of it:
+In Nylo every object or instance can manage being called both with (values) and {functions}, even at the same time. Here's a couple of common examples of it:
 
-    forever {print('hi')}
-    if (3=2) {print('math is broken')}
+    forever {print 'hi'}
+    if (3=2) {print 'math is broken'}
     
-Forever and if are two variables referring to buil-it objects, but in Nylo you can also call istances of common types:
+Forever and if are two variables referring to built-it objects, but in Nylo you can also call instances of common types:
 
     // repeat 2 times a piece of code
     2{} 
@@ -70,36 +76,39 @@ Forever and if are two variables referring to buil-it objects, but in Nylo you c
     (3=2){}
     // execute code one time for element
     [1,2,3]{x|}
+
+Again, you can use indentation:
+
+    2
+         print "This will be printed two times"
+    3=2
+         print "DUH - math is broken"
+    [1,2,3]
+         x | x ^ 2
     
-Obviusly, you can yourself create objects that can manage being called by functions.
+Obviously, you can yourself create objects that can manage being called by functions.
 
-**5) Quick and dirty class definition and istances creation**
+**5) Quick and dirty class definition and instances creation**
 
-Classes and istances are really really easy:
+Classes and instances are really really easy:
 
     point: {int x, y}
     point c: 3, -1
     
     money: {string currency, int value}
     money ticket: '$', 20
-    
-Obviusly you can also add functions to classes:
+ 
+You can also create classes using indentation:
 
-    point: {int x, y |
-        move: {
-            // no need to use self or this
-            x +: 1
-            y +: 1
-        }
-    }
-    
+    point:
+        int x, y
 
 **6) Quick and dirty special args everywhere**
 
     print('hello console!')
     print('hello file!' | to: 'file.txt')
     
-You can pass special arguments to functions, just like in many other programming languages, with (values | *args). This is althogh not limited just to round brackets. 
+You can pass special arguments to functions, just like in many other programming languages, with (values | *args). This is although not limited just to round brackets. 
 
 Let's say you want to get a the i-th value from a list, but returning 4 if i is outside of the list (like, 
     [1,2,3][5] 
@@ -134,13 +143,13 @@ And this is the code to check if a number is inside the range from 0 to 10:
     < true
     
 If there is a function without arguments called with just one argument, it will be set to 'implicit'. Also, if you put a symbol that clearly miss one argument, it will set the missing one to 'implicit'. This is because some functions, such as split, also require a small function. 
-Ad ex, this is how you split a string on spaces in nylo
+Ad ex, this is how you split a string on spaces in Nylo
 
-    split ('hello world') {=' '}
+    split 'hello world' {=' '}
 
 The second argument is a quick function that checks if the argument it's called with is a space. If it returns true, split will split the string. This is a more complex example with split:
 
-    > split ('au3oe8eu4a9') {x | int (x | standard: 9) < 5}
+    > split 'au3oe8eu4a9' {x | to_int (x | standard: 9) < 5}
     < ['au', 'oe8eu', 'a9']
     
 **8) Built-in argument iterations**
@@ -151,7 +160,7 @@ The second argument is a quick function that checks if the argument it's called 
 When you call a function that expects a x-type argument with a list of x-type arguments, Nylo will call the function multiple times, one with every argument in the list and join the return values in a single list. Here's a simple example: (& is the join operator)
 
     > fn: {int x | print('called with ' & x); return(x)}
-    > print( fn(1,2,3) )
+    > print fn(1,2,3) 
     < called with 1
     < called with 2
     < called with 3
