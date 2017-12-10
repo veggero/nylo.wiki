@@ -60,10 +60,13 @@ or like this if you have to
         int a, b | a+b
 
     2
-        print('repeat this 2 times')
+        print 'repeat this 2 times' 
 
     hunger > 10
         eat()
+
+    forever
+        print 'just wait, op is gonna deliver'
 
 ### 11) So many other amazing things
 
