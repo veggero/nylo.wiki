@@ -4,14 +4,14 @@ Good question, thanks for asking. Here's something you might like:
 
 TL;DR? Read the [ASAP Documentation](https://github.com/veggero/nylo/wiki/Overview) instead.
 
-**1) Colon as assignation symbol**
+**1) Colon as assignment symbol**
 
     answer: 42
 
 This isn't exactly a exciting feature, but we really have to tell you about this to make you understand most Nylo examples. In order to assign a variable you shall use : instead of =. This is for three reasons: 
 First, in this way we can use = instead of == to actually confront two variables, which makes it more clear .
-Second, using a = as assignation symbol doesn't make any sense, as expressions like a=a+1 are impossible for any school-grade kid. Assignation and equalization are simply two different things.
-Third, we wanted to make a more dictionary-like assignation. In dictionaries you use colon to separate couples of key and value, and in code you use colon to assign a value.
+Second, using a = as assignment symbol doesn't make any sense, as expressions like a=a+1 are impossible for any school-grade kid. Assignation and equalization are simply two different things.
+Third, we wanted to make a more dictionary-like assignment. In dictionaries you use colon to separate couples of key and value, and in code you use colon to assign a value.
 
 **2) Quick function syntax**
 
