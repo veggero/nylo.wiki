@@ -2,6 +2,12 @@
 
 AKA, Nylo ASAP.
 
+### 0) Hello world 
+
+Brackets are optional if there is only one argument and no symbols.
+
+    print 'Hello world!'
+
 ### 1) Fuck "=". Use ":" instead to assign. 
 
     answer: 42
