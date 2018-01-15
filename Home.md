@@ -1,13 +1,3 @@
-Welcome to the Nylo's documentation!
+Nylo is the best programming language. Its syntax will make you reconsider sex.
 
-![](https://github.com/veggero/nylo/blob/master/images/NyloBanner.png?raw=true)
-
-**Why should I use Nylo?** Because it feels better than having sex.
-
-**What's Nylo's target?** To change the world.
-
-**Wait, how?** You might want to read "How will Nylo change the world".
-
-**How is Nylo better than Sex?** You might want to read "[Quick Deep Documentation](https://github.com/veggero/nylo/wiki/Quick-Deep-Documentation)".
-
-**Where can I use Nylo?** I'm... still working on it. 
+First relase on the 25th of May.
