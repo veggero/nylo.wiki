@@ -1,1 +1,2 @@
-1:10{(::){in 10{2}{+1}}}
+weird_point: {list int(>0) x, 
+              list int(<0) y}
